@@ -47,3 +47,4 @@
 [![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=CARE-Edit&radfasf&arasfd880&repo=Code&theme=default&description_lines_count=3)](https://github.com/CARE-Edit/Code)
 
 [![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=WildActor&radfasf&arasfd880&repo=WildActor&theme=default&description_lines_count=3)](https://github.com/WildActor/WildActor)
+[![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=LiuJF1226&radfasf&arasfd880&repo=Entity3R&theme=default&description_lines_count=3)](https://github.com/LiuJF1226/Entity3R)
