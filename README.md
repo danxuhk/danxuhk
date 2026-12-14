@@ -52,4 +52,7 @@
 [![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=SAFE-Hair&radfasf&arasfd905&repo=Code&theme=default&description_lines_count=3)](https://github.com/SAFE-Hair/Code)
 [![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=yangcaoai&radfasf&arasfd905&repo=PartAgent_Agent_for_3D_Part_Seg&theme=default&description_lines_count=3)](https://github.com/yangcaoai/PartAgent_Agent_for_3D_Part_Seg)
 
+[![Readme Card](https://github-readme-stats-znkt.vercel.app/api/pin/?username=W-Ted&radfasf&arasfd905&repo=N3D-VLM&theme=default&description_lines_count=3)](https://github.com/W-Ted/N3D-VLM)
+
+
 
